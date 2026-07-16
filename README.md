@@ -7,7 +7,7 @@ I am a **Software Engineer** specializing in **Backend Development**. With a bac
 ### 🛠️ Tech Stack & Tools
 
 *   **Languages:** Java, Python, C#, C++
-*   **Frameworks & Libraries:** Spring Boot, .Net, Junit5
+*   **Frameworks & Libraries:** Spring Boot, .NET, Junit5
 *   **Architecture & Design:** Microservices, RESTful APIs, Clean Architecture, SOLID Principles
 *   **Databases & Tools:** PostgreSQL, MySQL, Redis, Git, Docker
 
